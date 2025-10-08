@@ -8,6 +8,7 @@ public class AccountsMicroserviceApplication {
 
     public static void main(String[] args) {
         SpringApplication.run(AccountsMicroserviceApplication.class, args);
+
     }
 
 }
